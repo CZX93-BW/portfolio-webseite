@@ -99,6 +99,16 @@
                 </span>
               }
             </div>
+
+            @if (project.courseFrontend) {
+              <p class="projects-dialog__credit">
+                {{ text().courseCredit }}
+                <a href="licenses/Developer-Akademie.txt" target="_blank" rel="noopener noreferrer">{{ text().courseLicense }}</a>
+                @if (project.liveUrl && project.documentationUrl) {
+                  · <a [href]="project.documentationUrl" target="_blank" rel="noopener noreferrer">{{ text().documentation }}</a>
+                }
+              </p>
+            }
           </div>
         </div>
       </div>

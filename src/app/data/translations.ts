@@ -53,7 +53,7 @@ export const translations = {
       label: 'Technologies',
       title: 'Skill Set',
       intro:
-        'My technical focus is on JavaScript, TypeScript, Angular, Python and Django. Through hands-on projects, I have gained experience with REST APIs, databases and developing complete web applications. I am particularly interested in scalable architectures, automation and AI integration.',
+        'I build interfaces with Angular and APIs with Python and Django. For Quizzly, I connected speech recognition to a quiz generator. For Videoflix, I automated video conversion. I run Coderr and KanMind on my own Linux VPS.',
       questionStart: 'Do you need',
       questionHighlight: 'another skill?',
       contact: 'Technologies are constantly evolving. That is exactly what makes software development exciting to me. I enjoy exploring new topics and look forward to developing solutions together and contributing my skills.',
@@ -61,12 +61,19 @@ export const translations = {
       learningInterest: 'I enjoy learning new things',
       categoriesLabel: 'Skill categories',
       sharedLabel: 'Collaboration and learning',
-      learningStatus: 'Learning',
-      categories: { frontend: 'Frontend', backend: 'Backend', security: 'Cyber Security' },
+      categories: {
+        frontend: 'Frontend',
+        backend: 'Backend',
+        security: 'Security',
+        ai: 'AI & Automation',
+        deployment: 'Deployment',
+      },
       descriptions: {
         frontend: 'Responsive interfaces, reusable components and accessible interaction.',
-        backend: 'REST APIs and relational data models built with Coderr and KanMind. Docker and Compose are my current focus.',
-        security: 'Applied web security from my backend projects: authentication, permissions and validation.',
+        backend: 'I model data in PostgreSQL and SQLite, test REST APIs and use Redis for background jobs and caching.',
+        security: 'I use token authentication, permissions and input validation. Videoflix and Quizzly store JWTs in HttpOnly cookies.',
+        ai: 'I use Codex and Claude Code for development. Quizzly pairs Whisper with Gemini. Videoflix queues FFmpeg jobs with Django RQ.',
+        deployment: 'I deploy Coderr and KanMind with Docker Compose on a Linux VPS. Caddy routes requests to both apps over HTTPS.',
       },
       names: {
         accessibility: 'Accessibility',
@@ -91,6 +98,8 @@ export const translations = {
       github: 'GitHub',
       liveTest: 'Live demo',
       documentation: 'Documentation',
+      courseCredit: 'Developed during training at Developer Akademie GmbH. I built the backend. The academy supplied the frontend.',
+      courseLicense: 'Frontend license',
       nextProject: 'Next project',
     },
     testimonials: {
@@ -231,7 +240,7 @@ export const translations = {
       label: 'Technologien',
       title: 'Skill Set',
       intro:
-        'Ich arbeite mit JavaScript, TypeScript und Angular sowie mit Python und Django. In praktischen Projekten habe ich Webanwendungen mit REST-APIs und Datenbanken umgesetzt. Mich interessieren gut geplante Softwarearchitektur, Automatisierung und ein sinnvoller Einsatz von KI.',
+        'Ich entwickle Oberflächen mit Angular und APIs mit Python und Django. Für Quizzly habe ich Spracherkennung mit einem Quizgenerator verbunden, für Videoflix die Videokonvertierung automatisiert. Coderr und KanMind betreibe ich auf meinem Linux-Server.',
       questionStart: 'Du brauchst',
       questionHighlight: 'einen anderen Skill?',
       contact:
@@ -240,16 +249,23 @@ export const translations = {
       learningInterest: 'Ich lerne gerne Neues',
       categoriesLabel: 'Skill-Kategorien',
       sharedLabel: 'Zusammenarbeit und Lernen',
-      learningStatus: 'Im Aufbau',
-      categories: { frontend: 'Frontend', backend: 'Backend', security: 'Cyber Security' },
+      categories: {
+        frontend: 'Frontend',
+        backend: 'Backend',
+        security: 'Security',
+        ai: 'KI & Automation',
+        deployment: 'Deployment',
+      },
       descriptions: {
         frontend: 'Responsive Oberflächen, wiederverwendbare Komponenten und zugängliche Bedienung.',
-        backend: 'REST-APIs und relationale Datenmodelle aus Coderr und KanMind. Aktuell vertiefe ich Docker und Compose.',
-        security: 'Angewandte Websicherheit aus meinen Backend-Projekten: Authentifizierung, Berechtigungen und Validierung.',
+        backend: 'Ich modelliere Daten in PostgreSQL und SQLite, teste REST-APIs und nutze Redis für Hintergrundaufgaben und Caching.',
+        security: 'Ich prüfe Zugriffsrechte und Eingaben in der API. Videoflix und Quizzly nutzen JWTs in HttpOnly-Cookies.',
+        ai: 'Ich nutze Codex und Claude Code bei der Entwicklung. Quizzly verbindet Whisper mit Gemini. In Videoflix steuert Django RQ die FFmpeg-Aufträge.',
+        deployment: 'Coderr und KanMind laufen mit Docker Compose auf meinem Linux-VPS. Caddy leitet HTTPS-Anfragen an die jeweilige Anwendung weiter.',
       },
       names: {
         accessibility: 'Barrierefreiheit',
-        dataModelling: 'Datenmodellierung',
+        dataModelling: 'Daten\u00admodellierung',
         apiTests: 'API-Tests',
         tokenAuth: 'Token-Auth',
         accessControl: 'Zugriffsrechte',
@@ -270,6 +286,8 @@ export const translations = {
       github: 'GitHub',
       liveTest: 'Demo öffnen',
       documentation: 'Dokumentation',
+      courseCredit: 'Entwickelt im Rahmen des Weiterbildungsprogramms der Developer Akademie GmbH. Das Backend stammt von mir, das Frontend von der Akademie.',
+      courseLicense: 'Frontend-Lizenz',
       nextProject: 'Nächstes Projekt',
     },
     testimonials: {

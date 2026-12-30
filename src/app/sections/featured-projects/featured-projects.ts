@@ -150,6 +150,9 @@ export class FeaturedProjectsComponent implements OnInit, OnDestroy {
 
     if (nextProject) {
       this.selectedProject.set(nextProject);
+      this.dialogElement()?.nativeElement
+        .querySelectorAll('.projects-dialog__scroll-area, .projects-dialog__body')
+        .forEach((area) => area.scrollTop = 0);
     }
   }
 

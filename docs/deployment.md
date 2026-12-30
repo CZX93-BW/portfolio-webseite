@@ -37,7 +37,7 @@ curl.exe -I http://bastian-wollny.de/
 curl.exe -I https://bastian-wollny.de/privacy-policy
 ```
 
-A matching filename identifies the frontend bundle. The separately served catalogue and images are checked in the browser. I open both legal URLs directly, reload them, switch languages, open both project dialogs and send a contact message. Receipt is checked in the destination mailbox. The [release checklist](../README.md#quality-checklist) also covers keyboard navigation, form feedback and mobile layout.
+A matching filename identifies the frontend bundle. The separately served catalogue and images are checked in the browser. I open both legal URLs directly, reload them, switch languages, open all six project dialogs and send a contact message. Receipt is checked in the destination mailbox. The [release checklist](../README.md#quality-checklist) also covers keyboard navigation, form feedback and mobile layout.
 
 ## Troubleshooting
 

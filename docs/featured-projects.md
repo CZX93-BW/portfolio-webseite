@@ -13,14 +13,17 @@ When the section is initialised, [ProjectService](../src/app/services/project.se
 | `technologies` | An ordered list of names and icon paths is used for the list summary and dialog. |
 | `previewImagePath`, `dialogImagePath` | Separate paths are supported for the two layouts. The same image can also be used in both. |
 | `githubUrl`, `liveUrl` | External actions are rendered from these URLs. An empty GitHub URL is displayed as a disabled action. |
-| `documentationUrl` | An optional documentation action is used when `liveUrl` is empty. If both are empty, the live action is displayed as disabled. |
+| `documentationUrl` | For a local project, the documentation replaces the live action. For a live course project, it appears alongside the credits. If both URLs are empty, the live action is disabled. |
+| `courseFrontend` | Shows attribution and the license link for the supplied frontends. |
 | `previewCaption` | An optional localised caption is used with the project title for a typographic backend cover when the corresponding image path is empty. |
 
 To add a project, I copy an entry in [projects.json](../public/data/projects.json), assign a unique ID and display number, fill in both languages, and place its images under `public/img/`. A public file at `public/img/example.jpg` is referenced as `img/example.jpg`. Record order determines the order of the list and the next-project action.
 
 ## Backend projects
 
-I added Coderr and KanMind as entries 03 and 04. Their descriptions identify my backend work and the separately supplied Developer Akademie frontend. Coderr is deployed with Docker and Compose and is linked through the live-demo action at `https://coderr.bastian-wollny.de/`. I use `public/img/coderr_img.png` for its list preview and dialog. KanMind continues to link to repository documentation while its `liveUrl` is empty. A live-demo URL takes precedence over the documentation action.
+I use entries 03–06 to show my Django APIs. Coderr and KanMind link to demos on my VPS. Videoflix and Quizzly link to the documentation in their backend repositories. All four include GitHub links and credit the supplied frontends.
+
+The Coderr preview uses the existing PNG. I captured the KanMind board with fictional tasks and the Videoflix and Quizzly landing pages from local copies of the course frontends. The latter uses the spelling “Quizly” on screen. The screenshots are WebP files in `public/img/`. The frontend license is served from `public/licenses/Developer-Akademie.txt`.
 
 Typographic covers are rendered by [BackendPreview](../src/app/sections/featured-projects/backend-preview/backend-preview.ts). I use project names, Python and Django icons and a localised caption. These covers reserve the same space as project images. A supplied image path takes precedence and can replace a cover later.
 

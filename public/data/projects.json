@@ -48,8 +48,8 @@
     "number": "03",
     "title": "Coderr",
     "description": {
-      "en": "My Django REST backend for a service marketplace with customer and business accounts, tiered offers, orders and reviews. I implemented the data models, API, validation and access rules and verified the workflows with Django tests and Postman. The frontend was provided by Developer Akademie. The application is deployed with Docker and Compose and can be tried in the live demo.",
-      "de": "Mein Django-REST-Backend für einen Dienstleistungsmarktplatz mit Kunden- und Anbieterprofilen, Angebotspaketen, Bestellungen und Bewertungen. Ich habe Datenmodelle, API, Validierung und Zugriffsregeln umgesetzt und die Abläufe mit Django-Tests und Postman geprüft. Das Frontend wurde von der Developer Akademie bereitgestellt. Die Anwendung ist mit Docker und Compose bereitgestellt und kann über die Live-Demo ausprobiert werden."
+      "en": "On Coderr, providers offer services in different packages. I built the REST API for profiles, offers, orders and reviews. When a provider edits an offer, existing orders keep the price and terms agreed at checkout.",
+      "de": "Auf Coderr bieten Dienstleister verschiedene Leistungspakete an. Ich habe die REST-API für Profile, Angebote, Bestellungen und Bewertungen entwickelt. Ändert sich ein Angebot, bleiben Preis und Leistungsumfang einer bestehenden Buchung erhalten."
     },
     "technologies": [
       {
@@ -67,25 +67,26 @@
       {
         "name": "SQLite",
         "iconPath": "icons/skillset/sql.svg"
+      },
+      {
+        "name": "Docker",
+        "iconPath": "icons/skillset/docker.svg"
       }
     ],
     "previewImagePath": "img/coderr_img.png",
     "dialogImagePath": "img/coderr_img.png",
-    "previewCaption": {
-      "en": "Services, orders and reviews",
-      "de": "Dienstleistungen, Bestellungen und Bewertungen"
-    },
     "githubUrl": "https://github.com/CZX93-BW/coderr-backend",
     "liveUrl": "https://coderr.bastian-wollny.de/",
-    "documentationUrl": "https://github.com/CZX93-BW/coderr-backend#project-documentation"
+    "documentationUrl": "https://github.com/CZX93-BW/coderr-backend#project-documentation",
+    "courseFrontend": true
   },
   {
     "id": "kanmind",
     "number": "04",
     "title": "KanMind",
     "description": {
-      "en": "My Django REST backend for collaborative Kanban project management. I implemented boards, tasks, assignments and comments, including token authentication and access rules based on ownership and board membership. Input validation and API workflows were checked with Postman. The frontend was provided by Developer Akademie.",
-      "de": "Mein Django-REST-Backend für die gemeinsame Projektverwaltung nach dem Kanban-Prinzip. Ich habe Boards, Aufgaben, Zuweisungen und Kommentare sowie Token-Authentifizierung und Zugriffsregeln anhand von Besitz und Board-Mitgliedschaft umgesetzt. Eingabevalidierung und API-Abläufe wurden mit Postman geprüft. Das Frontend wurde von der Developer Akademie bereitgestellt."
+      "en": "Teams use KanMind to assign tasks on a Kanban board and discuss progress in comments. I built the API for boards, tasks and comments. Access depends on who owns the board and who belongs to it.",
+      "de": "In KanMind verteilen Teams Aufgaben auf einem Kanban-Board und kommentieren ihren Fortschritt. Ich habe die API für Boards, Aufgaben und Kommentare entwickelt. Sie prüft bei jedem Zugriff, wem das Board gehört und wer Mitglied ist."
     },
     "technologies": [
       {
@@ -103,16 +104,91 @@
       {
         "name": "SQLite",
         "iconPath": "icons/skillset/sql.svg"
+      },
+      {
+        "name": "Docker",
+        "iconPath": "icons/skillset/docker.svg"
       }
     ],
-    "previewImagePath": "",
-    "dialogImagePath": "",
-    "previewCaption": {
-      "en": "Boards, tasks and collaboration",
-      "de": "Boards, Aufgaben und Zusammenarbeit"
-    },
+    "previewImagePath": "img/kanmind.webp",
+    "dialogImagePath": "img/kanmind.webp",
     "githubUrl": "https://github.com/CZX93-BW/kanmind-backend",
+    "liveUrl": "https://kanmind.bastian-wollny.de/",
+    "documentationUrl": "https://github.com/CZX93-BW/kanmind-backend#project-documentation",
+    "courseFrontend": true
+  },
+  {
+    "id": "videoflix",
+    "number": "05",
+    "title": "Videoflix",
+    "description": {
+      "en": "After an MP4 upload, an RQ worker uses FFmpeg to prepare HLS streams in 480p, 720p and 1080p. I built the video processing workflow and playback API. Redis holds the job queue and caches the video catalogue.",
+      "de": "Nach einem MP4-Upload verarbeitet ein RQ-Worker das Video mit FFmpeg für HLS-Streaming in 480p, 720p und 1080p. Ich habe die Verarbeitung und die Wiedergabe-API umgesetzt. Redis verwaltet die Warteschlange und speichert den Videokatalog zwischen."
+    },
+    "technologies": [
+      {
+        "name": "Django",
+        "iconPath": "icons/skillset/django.svg"
+      },
+      {
+        "name": "PostgreSQL",
+        "iconPath": "icons/skillset/postgresql.svg"
+      },
+      {
+        "name": "Redis",
+        "iconPath": "icons/skillset/redis.svg"
+      },
+      {
+        "name": "FFmpeg",
+        "iconPath": "icons/skillset/film.svg"
+      },
+      {
+        "name": "HLS",
+        "iconPath": "icons/skillset/stream.svg"
+      }
+    ],
+    "previewImagePath": "img/videoflix.webp",
+    "dialogImagePath": "img/videoflix.webp",
+    "githubUrl": "https://github.com/CZX93-BW/videoflix-backend",
     "liveUrl": "",
-    "documentationUrl": "https://github.com/CZX93-BW/kanmind-backend#project-documentation"
+    "documentationUrl": "https://github.com/CZX93-BW/videoflix-backend#project-documentation",
+    "courseFrontend": true
+  },
+  {
+    "id": "quizzly",
+    "number": "06",
+    "title": "Quizzly",
+    "description": {
+      "en": "Quizzly turns a YouTube link into a ten-question quiz in German. I integrated FFmpeg and Whisper to process and transcribe the audio locally. My API sends the transcript to Gemini and validates the generated quiz before saving it.",
+      "de": "Aus einem YouTube-Link erstellt Quizzly ein Quiz mit zehn Fragen auf Deutsch. Ich habe FFmpeg und Whisper für die lokale Audioverarbeitung und Transkription eingebunden. Meine API lässt Gemini aus dem Transkript Fragen erzeugen und prüft das Format des Quiz vor dem Speichern."
+    },
+    "technologies": [
+      {
+        "name": "Python",
+        "iconPath": "icons/skillset/python.svg"
+      },
+      {
+        "name": "Django",
+        "iconPath": "icons/skillset/django.svg"
+      },
+      {
+        "name": "FFmpeg",
+        "iconPath": "icons/skillset/film.svg"
+      },
+      {
+        "name": "Whisper",
+        "iconPath": "icons/skillset/waveform.svg"
+      },
+      {
+        "name": "Gemini API",
+        "iconPath": "icons/skillset/gemini.svg"
+      }
+    ],
+    "previewImagePath": "img/quizzly.webp",
+    "dialogImagePath": "img/quizzly.webp",
+    "githubUrl": "https://github.com/CZX93-BW/quizzly-backend",
+    "liveUrl": "",
+    "documentationUrl": "https://github.com/CZX93-BW/quizzly-backend#project-documentation",
+    "courseFrontend": true
   }
 ]

@@ -72,6 +72,9 @@ export interface Project {
   /** Documentation action used when a public live demo is unavailable. */
   documentationUrl?: string;
 
+  /** The project uses a frontend supplied by Developer Akademie. */
+  courseFrontend?: boolean;
+
   /** Localized caption for a typographic backend cover when no image is supplied. */
   previewCaption?: LocalizedText;
 }

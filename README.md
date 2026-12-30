@@ -37,6 +37,14 @@ The site can be explored in German or English. Visitors can read about my backgr
 | --- | --- | --- |
 | **Join** | A Kanban application built by a team of four. I worked on the Supabase integration and services for contacts, tasks and authentication. The board can be explored with guest access. | [Live demo](https://join.bastian-wollny.de) · [Source](https://github.com/CZX93-BW/Join) |
 | **Sharky – Jump and Swim** | I built this JavaScript Canvas game as an individual project. Two reefs can be explored using the keyboard or touch controls, with collectibles and a boss fight in each level. | [Play Sharky](https://sharky.bastian-wollny.de) · [Source](https://github.com/CZX93-BW/SharkyProject) |
+| **Coderr** | I built the marketplace API, including service packages, bookings and reviews. | [Live demo](https://coderr.bastian-wollny.de/) · [Source](https://github.com/CZX93-BW/coderr-backend) |
+| **KanMind** | I implemented collaboration and board permissions for tasks, reviews and comments. | [Live demo](https://kanmind.bastian-wollny.de/) · [Source](https://github.com/CZX93-BW/kanmind-backend) |
+| **Videoflix** | I implemented video processing, HLS playback and account activation in Django. | [Source](https://github.com/CZX93-BW/videoflix-backend) · [Documentation](https://github.com/CZX93-BW/videoflix-backend#project-documentation) |
+| **Quizzly** | I connected local audio transcription with quiz generation and validated the generated data. | [Source](https://github.com/CZX93-BW/quizzly-backend) · [Documentation](https://github.com/CZX93-BW/quizzly-backend#project-documentation) |
+
+Entwickelt im Rahmen des Weiterbildungsprogramms der Developer Akademie GmbH.
+
+For the four backend projects, I built the APIs and integrated the supplied frontends. The [Developer Akademie Learning License](public/licenses/Developer-Akademie.txt) applies to the academy's contributions shown in these previews. Videoflix and Quizzly run locally. The course frontend labels Quizzly as “Quizly”.
 
 ## Quickstart
 
@@ -107,7 +115,7 @@ I use this checklist before a release and repeat the hosting checks on the deplo
 - [ ] Check short and tall viewports in portrait and landscape. Look for horizontal scrolling, clipped text, overlap and text below the 16 px readability target.
 - [ ] Switch between German and English. Check the page language, project descriptions, testimonials and form feedback.
 - [ ] Open a project with the keyboard. Check focus, scrolling inside the dialog, background scroll lock, button visibility, Escape and focus return.
-- [ ] Visit both project demos and source repositories. Check that external web links open in a new tab.
+- [ ] Check the four public demos, all six source repositories and the documentation links. Check that external web links open in a new tab.
 - [ ] Check blur validation, error-message spacing, browser autofill and the required privacy checkbox.
 - [ ] Send a message through the deployed PHP endpoint and verify feedback and receipt in the destination mailbox.
 - [ ] Read both legal pages on mobile, open their URLs directly and reload them. Verify HTTPS redirection on the host.

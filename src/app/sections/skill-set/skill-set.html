@@ -60,9 +60,6 @@
                 <article class="skills__item">
                   <img class="skills__icon" [src]="skill.iconPath" alt="" width="60" height="60" />
                   <p>{{ skillName(skill) }}</p>
-                  @if (skill.learning) {
-                    <span class="skills__learning-status">{{ text().learningStatus }}</span>
-                  }
                 </article>
               }
             </div>
